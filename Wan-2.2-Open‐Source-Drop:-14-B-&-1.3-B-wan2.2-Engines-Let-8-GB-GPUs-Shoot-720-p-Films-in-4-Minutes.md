@@ -1,4 +1,4 @@
- In the early hours of today, Alibaba’s Tongyi Lab released Wan 2.2 in full—weights, code, and a ready-to-run Gradio demo—under [github.com/Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2). Stars on the repo raced past five digits before sunrise, proof the community has been waiting for this.
+ In the early hours of today, Alibaba’s Tongyi Lab released Wan 2.2 in full—weights, code, and a ready-to-run Gradio demo—under [](https://www.artany.ai/models/wan-ai). Stars on the repo raced past five digits before sunrise, proof the community has been waiting for this.
 
 I pulled the [[text](url)](https://www.artany.ai/models/wan-ai) 14 B model locally and fired it up on a single RTX 3070 8 GB card. In FP16, it delivered a 5-second 720 p cinematic clip in 4 min 12 s—clean frames, natural lighting, fluid motion. If your hardware is lighter, the [[text](url)](https://www.artany.ai/models/wan-ai) 1.3 B flavor needs just 8.19 GB VRAM and outputs 480 p in 1 min 55 s, still well above expectations.
 
